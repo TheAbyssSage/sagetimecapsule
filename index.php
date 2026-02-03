@@ -58,7 +58,7 @@
                         $timeFile    = 'timetounlock.txt';
 
                         if (!file_exists($timeFile)) {
-                            $unlockTime = strtotime('+1 second');
+                            $unlockTime = strtotime('+10 years');
                             file_put_contents($timeFile, $unlockTime);
                         }
 
